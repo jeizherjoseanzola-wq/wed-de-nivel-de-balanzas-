@@ -1,0 +1,30 @@
+{
+  "generic": {
+    "label": "Genérica / Calibración manual",
+    "type": "Analítica / Precisión",
+    "turnsPerDegree": 0.5,
+    "pitchMmPerTurn": 1.0,
+    "maxTravelMm": 10
+  },
+  "ohaus-pioneer": {
+    "label": "Ohaus Pioneer (ejemplo)",
+    "type": "Analítica",
+    "turnsPerDegree": 0.65,
+    "pitchMmPerTurn": 0.8,
+    "maxTravelMm": 12
+  },
+  "mettler-ms": {
+    "label": "Mettler Toledo MS (ejemplo)",
+    "type": "Precisión",
+    "turnsPerDegree": 0.4,
+    "pitchMmPerTurn": 1.0,
+    "maxTravelMm": 8
+  },
+  "sartorius-entris": {
+    "label": "Sartorius Entris II (ejemplo)",
+    "type": "Laboratorio",
+    "turnsPerDegree": 0.55,
+    "pitchMmPerTurn": 0.75,
+    "maxTravelMm": 10
+  }
+}
